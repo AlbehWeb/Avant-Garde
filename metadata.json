@@ -1,5 +1,5 @@
 {
-  "name": "SynergyOS",
+  "name": "SynergyOS AG360",
   "description": "An AI-powered executive dashboard featuring a Daily Brief automation tool that converts unstructured text into structured business data using Gemini 2.5.",
   "requestFramePermissions": [
     "camera"
